@@ -1,0 +1,18 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "vectors",
+    "label": "向量"
+  },
+  {
+    "type": "file",
+    "name": "strings",
+    "label": "字符串"
+  },
+  {
+    "type": "file",
+    "name": "hash-maps",
+    "label": "哈希映射"
+  }
+]

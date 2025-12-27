@@ -1,0 +1,7 @@
+{
+  "title": "面向对象编程特性",
+  "description": "探索 Rust 中的面向对象编程特性，包括对象、封装、继承和多态等概念",
+  "items": [
+    "object-oriented-features"
+  ]
+}

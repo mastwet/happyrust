@@ -1,0 +1,33 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "unsafe-rust",
+    "label": "不安全 Rust"
+  },
+  {
+    "type": "file",
+    "name": "advanced-traits",
+    "label": "高级 trait"
+  },
+  {
+    "type": "file",
+    "name": "advanced-types",
+    "label": "高级类型"
+  },
+  {
+    "type": "file",
+    "name": "advanced-functions",
+    "label": "高级函数和闭包"
+  },
+  {
+    "type": "file",
+    "name": "macros",
+    "label": "宏"
+  },
+  {
+    "type": "file",
+    "name": "ffi",
+    "label": "外部函数接口"
+  }
+]

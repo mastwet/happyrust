@@ -1,0 +1,16 @@
+{
+  "title": "模块系统",
+  "description": "学习 Rust 的模块系统，包括包和 Crate 的概念、模块定义、路径引用和可见性控制",
+  "items": [
+    {
+      "title": "包和 Crate",
+      "description": "了解 Rust 中包和 Crate 的概念与区别",
+      "path": "/modules-and-crates/packages-and-crates"
+    },
+    {
+      "title": "进一步认识 Cargo 和 Crates.io",
+      "description": "学习 Cargo 的高级功能，包括发布配置、发布到 Crates.io、工作空间等",
+      "path": "/modules-and-crates/advanced-cargo"
+    }
+  ]
+}

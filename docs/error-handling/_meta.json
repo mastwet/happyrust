@@ -1,0 +1,18 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "unrecoverable-errors-with-panic",
+    "label": "不可恢复的错误与 panic!"
+  },
+  {
+    "type": "file",
+    "name": "recoverable-errors-with-result",
+    "label": "可恢复的错误与 Result"
+  },
+  {
+    "type": "file",
+    "name": "to-panic-or-not-to-panic",
+    "label": "panic! 还是不 panic!"
+  }
+]

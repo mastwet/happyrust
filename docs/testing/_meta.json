@@ -1,0 +1,18 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "writing-tests",
+    "label": "编写测试"
+  },
+  {
+    "type": "file",
+    "name": "running-tests",
+    "label": "运行测试"
+  },
+  {
+    "type": "file",
+    "name": "test-organization",
+    "label": "测试组织"
+  }
+]

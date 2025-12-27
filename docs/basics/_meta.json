@@ -1,0 +1,28 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "variables",
+    "label": "变量"
+  },
+  {
+    "type": "file",
+    "name": "data-types",
+    "label": "数据类型"
+  },
+  {
+    "type": "file",
+    "name": "functions",
+    "label": "函数"
+  },
+  {
+    "type": "file",
+    "name": "comments",
+    "label": "注释"
+  },
+  {
+    "type": "file",
+    "name": "control-flow",
+    "label": "控制流"
+  }
+]

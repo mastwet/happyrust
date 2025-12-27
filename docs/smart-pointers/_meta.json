@@ -1,0 +1,25 @@
+{
+  "title": "智能指针",
+  "index": {
+    "title": "智能指针",
+    "display": "hidden"
+  },
+  "box": {
+    "title": "Box<T> 指向堆上的数据"
+  },
+  "deref-trait": {
+    "title": "使用 Deref Trait 将智能指针当作常规引用处理"
+  },
+  "drop-trait": {
+    "title": "使用 Drop Trait 运行清理代码"
+  },
+  "rc": {
+    "title": "Rc<T> 引用计数智能指针"
+  },
+  "refcell": {
+    "title": "RefCell<T> 和内部可变性模式"
+  },
+  "reference-cycles": {
+    "title": "引用循环与内存泄漏"
+  }
+}

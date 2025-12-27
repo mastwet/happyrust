@@ -1,0 +1,18 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "what-is-ownership",
+    "label": "什么是所有权"
+  },
+  {
+    "type": "file",
+    "name": "references",
+    "label": "引用与借用"
+  },
+  {
+    "type": "file",
+    "name": "slices",
+    "label": "切片"
+  }
+]

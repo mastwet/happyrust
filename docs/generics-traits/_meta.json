@@ -1,0 +1,18 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "generics",
+    "label": "泛型"
+  },
+  {
+    "type": "file",
+    "name": "traits",
+    "label": "特征"
+  },
+  {
+    "type": "file",
+    "name": "lifetimes",
+    "label": "生命周期"
+  }
+]

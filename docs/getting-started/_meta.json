@@ -1,0 +1,23 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "installation",
+    "label": "安装"
+  },
+  {
+    "type": "file",
+    "name": "hello-world",
+    "label": "Hello World"
+  },
+  {
+    "type": "file",
+    "name": "hello-cargo",
+    "label": "Hello Cargo"
+  },
+  {
+    "type": "file",
+    "name": "guessing-game",
+    "label": "猜数字游戏"
+  }
+]

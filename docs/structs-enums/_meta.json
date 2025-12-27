@@ -1,0 +1,33 @@
+[
+  "index",
+  {
+    "type": "file",
+    "name": "structs-simplified",
+    "label": "使用结构体组织数据"
+  },
+  {
+    "type": "file",
+    "name": "defining-structs",
+    "label": "定义结构体"
+  },
+  {
+    "type": "file",
+    "name": "example-structs",
+    "label": "结构体示例"
+  },
+  {
+    "type": "file",
+    "name": "defining-enums",
+    "label": "定义枚举"
+  },
+  {
+    "type": "file",
+    "name": "match-control-flow",
+    "label": "match 控制流"
+  },
+  {
+    "type": "file",
+    "name": "if-let-control-flow",
+    "label": "if let 控制流"
+  }
+]
