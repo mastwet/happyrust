@@ -134,3 +134,11 @@ npm run preview
 ---
 
 > 让我们一起愉快地学习 Rust！🦀✨
+
+## GitHub Pages
+
+- Push to main triggers .github/workflows/deploy-pages.yml.
+- This workflow builds static HTML and deploys to GitHub Pages.
+- Enable Settings -> Pages -> Build and deployment -> Source: GitHub Actions.
+- Site URL format: https://<your-github-username>.github.io/<repo-name>/.
+
